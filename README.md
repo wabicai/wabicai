@@ -15,12 +15,10 @@
 
 ### What I do
 
-I work across the wallet stack: the cross-platform client and the SDK that talks to hardware over USB and BLE. Frontend is home base; I go wherever the bug is.
-
-- **Cross-platform client:** one TypeScript codebase for iOS, Android, desktop, web and extension. I care about startup time, list performance and over-the-air updates.
-- **Hardware wallet infrastructure:** device APIs and USB/BLE transport for OneKey hardware.
-- **Security:** internal security validation and application analysis.
-- **AI-native engineering:** agent workflows in daily development, plus fixes merged upstream into AI and Web3 projects.
+- **Cross-platform performance:** startup, rendering and runtime performance across iOS, Android, desktop, web and extension.
+- **Cross-platform security:** application security, reverse engineering and security validation across platforms.
+- **Web3:** multi-chain wallets, hardware wallet SDKs and USB/BLE connectivity.
+- **AI agents:** agent workflows and tooling for research and engineering.
 
 ### Selected work
 
@@ -31,11 +29,7 @@ I work across the wallet stack: the cross-platform client and the SDK that talks
 
 ### Upstream contributions
 
-Fixes I've had merged into other projects:
-
-- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor/pull/2999) (65k★): keep embedding transport retries independent of rate-limit retries
-- [**JoshuaC215/agent-service-toolkit**](https://github.com/JoshuaC215/agent-service-toolkit/pull/409) (4.6k★): run sync handlers off the event loop so they don't block the agent service
-- [**starknet-io/starknet.js**](https://github.com/starknet-io/starknet.js/pull/1769): surface the node's error when a whole JSON-RPC batch is rejected
+[**BlueWallet**](https://github.com/BlueWallet/BlueWallet/pulls?q=author%3Awabicai) · [**Bitcoin Keeper**](https://github.com/KeeperCommunity/bitcoin-keeper/pulls?q=author%3Awabicai) · [**DeepTutor**](https://github.com/HKUDS/DeepTutor/pulls?q=author%3Awabicai) · [**agent-service-toolkit**](https://github.com/JoshuaC215/agent-service-toolkit/pulls?q=author%3Awabicai) · [**starknet.js**](https://github.com/starknet-io/starknet.js/pulls?q=author%3Awabicai)
 
 ### Stack
 
