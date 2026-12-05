@@ -1,36 +1,49 @@
-# Hi, I'm wabicai 👋
+<h1 align="center">wabicai</h1>
 
-**Senior Full-Stack Engineer (Frontend-Focused) @ OneKey**
+<p align="center">
+  <b>Senior Full-Stack Engineer @ <a href="https://github.com/OneKeyHQ">OneKey</a></b>
+</p>
 
-I build cross-platform wallet products and developer infrastructure. Frontend and client engineering are my main focus, with hands-on experience across backend services, commerce systems, AI agent tooling, and internal security testing.
+<p align="center">
+  <img alt="Merged PRs" src="https://img.shields.io/badge/merged%20PRs-690%2B-2ea44f?style=flat-square" />
+  <img alt="Contributions" src="https://img.shields.io/badge/contributions%20(last%20year)-2.5k%2B-0969da?style=flat-square" />
+  <img alt="OneKey Wallet stars" src="https://img.shields.io/github/stars/OneKeyHQ/app-monorepo?label=OneKey%20Wallet&style=flat-square" />
+  <a href="https://x.com/wabicai111"><img alt="X" src="https://img.shields.io/badge/X-@wabicai111-000000?style=flat-square&logo=x" /></a>
+</p>
 
-## Focus Areas
+---
 
-- **Frontend & cross-platform:** React, React Native, Electron, app performance, and over-the-air updates
-- **Hardware wallet infrastructure:** shared SDK capabilities and USB/BLE device integrations
-- **Full-stack commerce:** B2B storefronts, role-aware workflows, pricing, payments, and ERP integration
-- **AI agents & developer tools:** knowledge assistants, transaction explainability, and agent workflows
-- **Security & reverse engineering:** internal security validation and application analysis
+### What I do
 
-## Selected Work
+I work across the wallet stack: the cross-platform client and the SDK that talks to hardware over USB and BLE. Frontend is home base; I go wherever the bug is.
 
-| Project | Focus | Core Stack |
+- **Cross-platform client:** one TypeScript codebase for iOS, Android, desktop, web and extension. I care about startup time, list performance and over-the-air updates.
+- **Hardware wallet infrastructure:** device APIs and USB/BLE transport for OneKey hardware.
+- **Security:** internal security validation and application analysis.
+- **AI-native engineering:** agent workflows in daily development, plus fixes merged upstream into AI and Web3 projects.
+
+### Selected work
+
+| Project | What I do there | Stack |
 | --- | --- | --- |
-| [OneKey Wallet](https://github.com/OneKeyHQ/app-monorepo) | Cross-platform wallet client and product engineering | TypeScript, React Native |
-| [Hardware Wallet SDK](https://github.com/OneKeyHQ/hardware-js-sdk) | Shared device APIs and USB/BLE connectivity | TypeScript, USB, BLE |
-| B2B Partner Commerce | Storefront, operations workflows, payments, and ERP integration | Next.js, Vite, Node.js |
-| AI Agent Tooling | Developer knowledge assistants and transaction explainability | Python, FastAPI, LangChain |
+| [**OneKey Wallet**](https://github.com/OneKeyHQ/app-monorepo) | Open-source multi-chain wallet client; 150+ merged PRs | TypeScript · React Native · Electron |
+| [**Hardware JS SDK**](https://github.com/OneKeyHQ/hardware-js-sdk) | Device APIs and USB/BLE connectivity for OneKey hardware; 200+ merged PRs | TypeScript · WebUSB · BLE |
 
-## Tech Stack
+### Upstream contributions
 
-TypeScript · React · React Native · Electron · Next.js · Node.js · Python · FastAPI · PostgreSQL · Redis · USB · BLE
+Fixes I've had merged into other projects:
 
-## GitHub Activity
+- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor/pull/2999) (65k★): keep embedding transport retries independent of rate-limit retries
+- [**JoshuaC215/agent-service-toolkit**](https://github.com/JoshuaC215/agent-service-toolkit/pull/409) (4.6k★): run sync handlers off the event loop so they don't block the agent service
+- [**starknet-io/starknet.js**](https://github.com/starknet-io/starknet.js/pull/1769): surface the node's error when a whole JSON-RPC batch is rejected
+
+### Stack
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=wabicai&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wabicai&layout=compact&theme=default&hide_border=true&langs_count=6" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,electron,nodejs,vite,python,fastapi,postgres,redis,docker&perline=11" alt="Tech stack" />
 </p>
+
+### Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wabicai/wabicai/output/github-contribution-grid-snake-dark.svg" />
@@ -38,6 +51,4 @@ TypeScript · React · React Native · Electron · Next.js · Node.js · Python 
   <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/wabicai/wabicai/output/github-contribution-grid-snake.svg" />
 </picture>
 
-## Connect
-
-[GitHub](https://github.com/wabicai) · [X](https://x.com/wabicai111)
+<p align="center"><sub>BTC holder · long-termist · building in the open</sub></p>
